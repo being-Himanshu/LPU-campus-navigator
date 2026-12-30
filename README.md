@@ -9,6 +9,9 @@ An AI-powered Smart Campus Navigation System designed for Lovely Professional Un
 LPU Campus Navigator is a smart navigation platform developed to improve the campus experience. It combines interactive maps, indoor navigation, 360° virtual tours, and IoT-based sensor integration to help users find locations quickly and efficiently.
 
 ---
+LIVE DEMO : 
+https://smartlpushowcase.vercel.app/
+
 
 ## ✨ Features
 
